@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Picks | Affiliate Store</title>
+  <meta name="description" content="Handpicked products and deals from popular online stores.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav">
+    <a class="logo" href="#">My Picks</a>
+    <nav>
+      <a href="#products">Products</a>
+      <a href="#categories">Categories</a>
+      <a href="#about">About</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="container">
+      <p class="eyebrow">HANDPICKED FOR YOU</p>
+      <h1>Find your next favourite product.</h1>
+      <p>Simple recommendations from Amazon, Myntra, Flipkart and Savana.</p>
+      <a class="button" href="#products">Browse products</a>
+    </div>
+  </section>
+
+  <section id="categories" class="section">
+    <div class="container">
+      <h2>Categories</h2>
+      <div id="categoriesList" class="categories"></div>
+    </div>
+  </section>
+
+  <section id="products" class="section">
+    <div class="container">
+      <div class="section-top">
+        <div>
+          <h2>Products</h2>
+          <p class="muted">Click any product to visit the store.</p>
+        </div>
+        <input id="search" type="search" placeholder="Search products...">
+      </div>
+
+      <div id="productsGrid" class="products"></div>
+      <p id="empty" class="empty" hidden>No products found.</p>
+    </div>
+  </section>
+
+  <section id="about" class="section about">
+    <div class="container">
+      <h2>About</h2>
+      <p>This website contains affiliate links. If you purchase through a qualifying link, I may earn a commission at no extra cost to you.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <p>© 2026 My Picks</p>
+    <p>Affiliate Disclosure: Some links may be affiliate links.</p>
+  </div>
+</footer>
+
+<script src="js/products.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
