@@ -2,9 +2,9 @@
 const products = [
   {
     id: 1,
-    name: "Oversized Everyday T-Shirt",
+    name: "Ombre Zari Saree",
     store: "Myntra",
-    category: "Fashion",
+    category: "Ethnic",
     rating: 4.6,
     trending: true,
     vibe: ["Trend", "Minimal"],
