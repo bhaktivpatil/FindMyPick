@@ -51,7 +51,7 @@ function render() {
         <button class="heart ${wish.includes(p.id) ? " saved" : ""}"
             onclick="toggleWish(${p.id})">${wish.includes(p.id) ? "♥" : "♡"}</button>
             </div>
-    <div class="pbody"><span class="store">${esc(p.store)}</span>
+    <div class="pbody">
         <h3>${esc(p.name)}</h3>
         <div><a class="shop-button"
            href="${p.affiliateLink}"
