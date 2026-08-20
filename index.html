@@ -1,73 +1,132 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My Picks | Affiliate Store</title>
-  <meta name="description" content="Handpicked products and deals from popular online stores.">
-  <link rel="stylesheet" href="css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>FindMyPick</title>
+    <meta name="description" content="Curated affiliate product picks from popular stores.">
+    <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
-
-<header class="site-header">
-  <div class="container nav">
-    <a class="logo" href="#">My Picks</a>
-    <nav>
-      <a href="#products">Products</a>
-      <a href="#categories">Categories</a>
-      <a href="#about">About</a>
-    </nav>
-  </div>
-</header>
-
-<main>
-  <section class="hero">
-    <div class="container">
-      <p class="eyebrow">HANDPICKED FOR YOU</p>
-      <h1>Find your next favourite product.</h1>
-      <p>Simple recommendations from Amazon, Myntra, Flipkart and Savana.</p>
-      <a class="button" href="#products">Browse products</a>
-    </div>
-  </section>
-
-  <section id="categories" class="section">
-    <div class="container">
-      <h2>Categories</h2>
-      <div id="categoriesList" class="categories"></div>
-    </div>
-  </section>
-
-  <section id="products" class="section">
-    <div class="container">
-      <div class="section-top">
-        <div>
-          <h2>Products</h2>
-          <p class="muted">Click any product to visit the store.</p>
+    <header>
+        <div class="wrap nav"><a class="logo" href="#">✦ FindMyPick</a>
+            <nav><a href="#discover">Discover</a>
+                <!-- <a href="#trending">Trending</a> -->
+            </nav><button id="wishlistBtn">♡ <span id="wishCount">0</span></button>
         </div>
-        <input id="search" type="search" placeholder="Search products...">
-      </div>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="wrap heroGrid">
+                <div><span class="eyebrow">CURATED, NOT CROWDED</span>
+                    <h1><i>Find My Insta Looks.</i></h1>
+                    <p>Fashion, beauty and everyday finds worth a closer look - from stores you already know.</p>
+                    <div class="actions"><a class="btn dark" href="#discover">Explore picks ↗</a><button class="btn"
+                            id="quizBtn">Find my vibe ✨</button></div>
+                </div>
+                <div class="heroVisual">
+                    <div class="orbit"></div>
+                    <div class="feature">
+                        <div class="featureTop"><b>EDITOR'S PICK</b><span>♥</span></div>
+                        <div class="featureImg">👜</div><small>ACCESSORIES</small>
+                        <h3>Everyday statement bag</h3><strong>₹899</strong>
+                    </div>
+                    <div class="float f1">🔥 Trending now</div>
+                </div>
+            </div>
+        </section>
 
-      <div id="productsGrid" class="products"></div>
-      <p id="empty" class="empty" hidden>No products found.</p>
+        <!-- <section class="quick">
+            <div class="wrap quickGrid"><button data-scroll="deals">⚡ <b>Deal Radar</b><small>Best
+                        discounts</small></button><button data-scroll="trending">🔥 <b>Trending</b><small>Hot right
+                        now</small></button><button id="surprise">🎁 <b>Surprise Me</b><small>Random
+                        pick</small></button><button id="compare">⚖ <b>Compare</b><small>Up to 3 picks</small></button>
+            </div>
+        </section> -->
+        
+        <section class="section" id="discover">
+            <div class="wrap">
+                <div class="head">
+                    <div><span class="eyebrow">THE DISCOVERY DESK</span>
+                        <h2>Find your next pick</h2>
+                    </div><span id="count"></span>
+                </div>
+                <div class="filters">
+                    <label>⌕
+                        <input id="search" placeholder="Search products...">
+                    </label>
+                    <select
+                        id="store">
+                        <option>All stores</option>
+                        <option>Amazon</option>
+                        <option>Myntra</option>
+                        <option>Flipkart</option>
+                        <option>Savana</option>
+                    </select>
+                </div>
+                <div id="chips" class="chips"></div>
+                <div id="grid" class="grid"></div>
+                <div id="empty" class="empty" hidden>No matches. Try another search.</div>
+            </div>
+        </section>
+        <!-- <section class="section darkSec" id="trending">
+            <div class="wrap">
+                <div class="head light">
+                    <div><span class="eyebrow">WHAT'S HOT</span>
+                        <h2>Trending right now</h2>
+                    </div>
+                </div>
+                <div id="trendingGrid" class="trendGrid"></div>
+            </div>
+        </section> -->
+        <section class="section method">
+            <div class="wrap"><span class="eyebrow">THE FINDMYPICK METHOD</span>
+                <h2>Shopping, minus the noise.</h2>
+                <div class="steps">
+                    <div><b>01</b>
+                        <h3>We scan</h3>
+                        <p>Interesting products from the stores you already use.</p>
+                    </div>
+                    <div><b>02</b>
+                        <h3>We shortlist</h3>
+                        <p>Useful prices, discounts and ratings in one place.</p>
+                    </div>
+                    <div><b>03</b>
+                        <h3>You decide</h3>
+                        <p>Save, compare or jump straight to the store.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="wrap foot">
+            <div><a class="logo" href="#">✦ FindMyPick</a>
+                <p>Curated products for curious shoppers.</p>
+            </div>
+        </div>
+        <div class="copy">© 2026 FindMyPick</div>
+    </footer>
+    <div id="drawer" class="overlay">
+        <aside><button class="close" id="closeDrawer">×</button><span class="eyebrow">SAVED PICKS</span>
+            <h2>Your wishlist</h2>
+            <div id="wishItems"></div>
+        </aside>
     </div>
-  </section>
-
-  <section id="about" class="section about">
-    <div class="container">
-      <h2>About</h2>
-      <p>This website contains affiliate links. If you purchase through a qualifying link, I may earn a commission at no extra cost to you.</p>
+    <div id="modal" class="overlay">
+        <div class="modal"><button class="close" id="closeModal">×</button><span class="eyebrow">MINI PICK QUIZ</span>
+            <h2>What's your vibe?</h2>
+            <p>Choose a mood and we'll make a pick.</p>
+            <div class="quiz"><button data-vibe="Minimal">Clean & minimal</button><button data-vibe="Trend">Trend
+                    hunter</button><button data-vibe="Tech">Tech obsessed</button><button data-vibe="Comfort">Comfort
+                    first</button></div>
+            <div id="quizResult"></div>
+        </div>
     </div>
-  </section>
-</main>
-
-<footer>
-  <div class="container">
-    <p>© 2026 My Picks</p>
-    <p>Affiliate Disclosure: Some links may be affiliate links.</p>
-  </div>
-</footer>
-
-<script src="js/products.js"></script>
-<script src="js/app.js"></script>
+    <!-- <div id="toast"></div> -->
+    <script src="js/products.js"></script>
+    <script src="js/app.js"></script>
 </body>
 </html>
