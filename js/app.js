@@ -1,6 +1,6 @@
 const grid = document.getElementById("grid"),
   search = document.getElementById("search"),
-  store = document.getElementById("store"),
+  // store = document.getElementById("store"),
   chips = document.getElementById("chips"),
   count = document.getElementById("count"),
   //   toast = document.getElementById("toast"),
@@ -33,9 +33,11 @@ function list() {
   let q = search.value.toLowerCase().trim(),
     a = products.filter(
       (p) =>
-        (category === "All" || p.category === category) &&
-        (store.value === "All stores" || p.store === store.value) &&
-        `${p.name} ${p.category} ${p.store}`.toLowerCase().includes(q),
+        (category === "All" || p.category === category) 
+      // &&
+      //   (store.value === "All stores" || p.store === store.value) &&
+      //   `${p.name} ${p.category} ${p.store}`.toLowerCase().includes(q)
+        ,
     );
   return a;
 }
@@ -138,7 +140,7 @@ const icons = {
 };
 
 search.oninput = render;
-store.onchange = render;
+// store.onchange = render;
 document.getElementById("wishlistBtn").onclick = openWish;
 document.getElementById("closeDrawer").onclick = () =>
   document.getElementById("drawer").classList.remove("open");
@@ -146,8 +148,8 @@ document.getElementById("closeDrawer").onclick = () =>
 // document.getElementById("surprise").onclick = surprise;
 // document.getElementById("compare").onclick = compareNow;
 
-document.getElementById("quizBtn").onclick = () =>
-  document.getElementById("modal").classList.add("open");
+// document.getElementById("quizBtn").onclick = () =>
+//   document.getElementById("modal").classList.add("open");
 document.getElementById("closeModal").onclick = () =>
   document.getElementById("modal").classList.remove("open");
 document
