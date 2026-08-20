@@ -884,13 +884,16 @@ footer {
     }
 
     .section {
-        padding: 65px 0
+        padding: 10px 0
     }
 
     .section h2 {
         font-size: 31px
     }
     .heroVisual {
+        display: none
+    }
+    .hide-display {
         display: none
     }
     .filters select {
