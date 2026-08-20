@@ -933,4 +933,14 @@ footer {
     .shop {
         font-size: 9px
     }
+    .heroVisual {
+        display: none
+    }
+    .filters select {
+        font-size: small;
+        height: 25px;
+    }
+    .pimg {
+        height: 260px
+    }
 }
