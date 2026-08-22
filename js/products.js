@@ -197,5 +197,14 @@ const products = [
     trending: true,
     image: "..\\FindMyPick\\public\\IMG_022.JPG",
     affiliateLink: "YOUR_MYNTRA_AFFILIATE_LINK"
-  }
+  },
+  {
+    id: 23,
+    name: "Ombre Zari Saree",
+    store: "Myntra",
+    category: "Ethnic",
+    trending: true,
+    image: "..\\FindMyPick\\public\\IMG_023.JPG",
+    affiliateLink: "YOUR_MYNTRA_AFFILIATE_LINK"
+  },
 ];
