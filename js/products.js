@@ -2,7 +2,7 @@
 const products = [
   {
     id: 1,
-    name: "Geroo Luxe Ombre Zari Saree",
+    name: "Geroo Luxe Zari Saree",
     store: "Myntra",
     category: "Ethnic",
     trending: true,
@@ -20,7 +20,7 @@ const products = [
   },
   {
     id: 3,
-    name: "StyleCast Women Casual Shirt",
+    name: "StyleCast Casual Shirt",
     store: "Myntra",
     category: "Casual",
     trending: true,
@@ -29,7 +29,7 @@ const products = [
   },
   {
     id: 4,
-    name: "StyleCast A-Line Maxi Skirt",
+    name: "StyleCast Maxi Skirt",
     store: "Myntra",
     category: "Casual",
     trending: true,
@@ -38,7 +38,7 @@ const products = [
   },
   {
     id: 5,
-    name: "TAILORMADE CLOTHING Dress",
+    name: "Fit & Flare Dress",
     store: "Myntra",
     category: "Casual",
     trending: true,
@@ -47,7 +47,7 @@ const products = [
   },
   {
     id: 6,
-    name: "Zucchini Floral Print Mini Dress",
+    name: "Floral Print Mini Dress",
     store: "Myntra",
     category: "Casual",
     trending: true,
@@ -56,7 +56,7 @@ const products = [
   },
   {
     id: 7,
-    name: "LULU & SKY Women Print Dress",
+    name: "LULU & SKY Print Dress",
     store: "Myntra",
     category: "Casual",
     trending: true,
@@ -101,7 +101,7 @@ const products = [
   },
   {
     id: 12,
-    name: "Xpose Skinny Fit Denim Shorts",
+    name: "Xpose Denim Shorts",
     store: "Myntra",
     category: "Casual",
     trending: true,
@@ -110,7 +110,7 @@ const products = [
   },
   {
     id: 13,
-    name: "StyleCast Striped Cap Sleeves Top",
+    name: "StyleCast Top",
     store: "Myntra",
     category: "Casual",
     trending: true,
@@ -119,7 +119,7 @@ const products = [
   },
   {
     id: 14,
-    name: "STREET 9 Cotton Denim Crop Top",
+    name: "Cotton Denim Crop Top",
     store: "Myntra",
     category: "Casual",
     trending: true,
@@ -128,7 +128,7 @@ const products = [
   },
   {
     id: 15,
-    name: "HAUTEMODA Winter Trench Coat",
+    name: "Winter Trench Coat",
     store: "Amazon",
     category: "Coats & Blazers",
     trending: true,
@@ -173,7 +173,7 @@ const products = [
   },
   {
     id: 20,
-    name: "Urbanic Cover Up Swim Dress",
+    name: "Cover Up Swim Dress",
     store: "Myntra",
     category: "Casual",
     trending: true,
@@ -182,7 +182,7 @@ const products = [
   },
   {
     id: 21,
-    name: "SCORPIUS High Slit Maxi Top",
+    name: "High Slit Maxi Top",
     store: "Myntra",
     category: "Casual",
     trending: true,
@@ -191,7 +191,7 @@ const products = [
   },
   {
     id: 22,
-    name: "Floral Print Fit and Flare Dress",
+    name: "Floral Print Dress",
     store: "Myntra",
     category: "Casual",
     trending: true,
@@ -200,7 +200,7 @@ const products = [
   },
   {
     id: 23,
-    name: "Miss Mosa By Akanksha Maxi Dress",
+    name: "Maxi Dress",
     store: "Myntra",
     category: "Casual",
     trending: true,
@@ -209,7 +209,7 @@ const products = [
   },
   {
     id: 24,
-    name: "Molcha Sleeveless Saree Blouse",
+    name: "Molcha Sleeveless Blouse",
     store: "Myntra",
     category: "Casual",
     trending: true,
